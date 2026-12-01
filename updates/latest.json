@@ -1,13 +1,13 @@
 {
-  "version": "0.6.4",
-  "date": "2026-11-27",
-  "asar": "app-0.6.4.asar",
-  "size": 2010114,
-  "sha256": "962b3c463ead0a1d6e5153ecc65f2f1677e53e7e7ca329da30c45616530ee1ad",
+  "version": "0.6.5",
+  "date": "2026-12-01",
+  "asar": "app-0.6.5.asar",
+  "size": 2010362,
+  "sha256": "7e1eb1950815b67bf5c89593a0387718a593c51d1071f6a5098af151cf052fb9",
   "minElectron": "45.2.3",
-  "full": "BlacklinePitwall-0.6.4-Windows-x64.zip",
+  "full": "BlacklinePitwall-0.6.5-Windows-x64.zip",
   "notes": [
-    "Corrige o pedido de atualização em looping: o app agora reconhece a versão instalada",
-    "Ajustes internos no empacotamento para a versão sempre bater com o arquivo publicado"
+    "Corrige os botões da barra superior (Seca, Úmida, Molhada) que não reconheciam o clique enquanto o jogo enviava dados",
+    "Os demais comandos da tela ao vivo voltam a responder, incluindo trocar a sessão para a que está no jogo"
   ]
 }
