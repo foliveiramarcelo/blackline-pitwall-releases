@@ -1,18 +1,15 @@
 {
-  "version": "0.6.6",
+  "version": "0.6.7",
   "date": "2026-12-02",
-  "asar": "app-0.6.6.asar",
-  "size": 2066624,
-  "sha256": "e6dbba81ace88d1ff95a6c7bd0e58bacdf77fb2618c3bd30f4494fcbdf0d9759",
+  "asar": "app-0.6.7.asar",
+  "size": 2069336,
+  "sha256": "747b3d0368d333dafb57921531ee317ebf96c1f9f8464218c9cae27065145389",
   "minElectron": "45.2.3",
-  "full": "BlacklinePitwall-0.6.6-Windows-x64.zip",
+  "full": "BlacklinePitwall-0.6.7-Windows-x64.zip",
   "notes": [
-    "Visual novo aprovado: menu lateral, faixa do topo com a condição da pista, tipografia Blackline (Rajdhani, Inter e IBM Plex Mono) e painéis com profundidade, leituras em poço, seletores e botões em relevo e indicadores como LED",
-    "Motor de cálculo único para os GT3: altura real, camber e toe calculados com as proporções medidas na Corvette, para todos os carros",
-    "Aston Martin Vantage GT3 (2024) e Acura NSX recalibrados por prints: padrão, faixas, passos, alturas e pesos novos",
-    "Corvette Z06 GT3.R recalibrada por vídeo (faixas, padrão e modelo de altura com erro de 0,1 mm)",
-    "Demais GT3 ainda com a base de setembro, com ganhos de altura ajustados aos extremos de setembro; calibração por prints segue carro a carro",
-    "Tanque de 5 a 120 L em todos os GT3: a ficha, a agenda e o cálculo de combustível da corrida respeitam o limite e avisam quando a corrida pede parada",
-    "Balanço de freio de 0 a 100 nos GT3"
+    "BMW M4 GT3 calibrada clique a clique: padrão, faixas, altura real, camber e toe medidos no jogo",
+    "Corvette Z06 GT3.R atualizada: altura padrão, pesos, mínimos, máximos e cliques +1 e −1 conferidos",
+    "Combustível entra no cálculo da altura real e do camber na BMW e na Corvette (medido de 5 a 120 L)",
+    "Cáster passa a mudar a altura dianteira na BMW, como no jogo"
   ]
 }
