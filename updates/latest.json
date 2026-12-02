@@ -1,13 +1,18 @@
 {
-  "version": "0.6.5",
-  "date": "2026-12-01",
-  "asar": "app-0.6.5.asar",
-  "size": 2010362,
-  "sha256": "7e1eb1950815b67bf5c89593a0387718a593c51d1071f6a5098af151cf052fb9",
+  "version": "0.6.6",
+  "date": "2026-12-02",
+  "asar": "app-0.6.6.asar",
+  "size": 2066624,
+  "sha256": "e6dbba81ace88d1ff95a6c7bd0e58bacdf77fb2618c3bd30f4494fcbdf0d9759",
   "minElectron": "45.2.3",
-  "full": "BlacklinePitwall-0.6.5-Windows-x64.zip",
+  "full": "BlacklinePitwall-0.6.6-Windows-x64.zip",
   "notes": [
-    "Corrige os botões da barra superior (Seca, Úmida, Molhada) que não reconheciam o clique enquanto o jogo enviava dados",
-    "Os demais comandos da tela ao vivo voltam a responder, incluindo trocar a sessão para a que está no jogo"
+    "Visual novo aprovado: menu lateral, faixa do topo com a condição da pista, tipografia Blackline (Rajdhani, Inter e IBM Plex Mono) e painéis com profundidade, leituras em poço, seletores e botões em relevo e indicadores como LED",
+    "Motor de cálculo único para os GT3: altura real, camber e toe calculados com as proporções medidas na Corvette, para todos os carros",
+    "Aston Martin Vantage GT3 (2024) e Acura NSX recalibrados por prints: padrão, faixas, passos, alturas e pesos novos",
+    "Corvette Z06 GT3.R recalibrada por vídeo (faixas, padrão e modelo de altura com erro de 0,1 mm)",
+    "Demais GT3 ainda com a base de setembro, com ganhos de altura ajustados aos extremos de setembro; calibração por prints segue carro a carro",
+    "Tanque de 5 a 120 L em todos os GT3: a ficha, a agenda e o cálculo de combustível da corrida respeitam o limite e avisam quando a corrida pede parada",
+    "Balanço de freio de 0 a 100 nos GT3"
   ]
 }
