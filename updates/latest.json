@@ -1,15 +1,17 @@
 {
-  "version": "0.6.7",
-  "date": "2026-12-02",
-  "asar": "app-0.6.7.asar",
-  "size": 2069336,
-  "sha256": "747b3d0368d333dafb57921531ee317ebf96c1f9f8464218c9cae27065145389",
+  "version": "0.6.8",
+  "date": "2026-12-03",
+  "asar": "app-0.6.8.asar",
+  "size": 2096218,
+  "sha256": "369c0c6c5f0088eb433bfa0bdc7b88683c2e13255c73b118de11589b86d9b62b",
   "minElectron": "45.2.3",
-  "full": "BlacklinePitwall-0.6.7-Windows-x64.zip",
+  "full": "BlacklinePitwall-0.6.8-Windows-x64.zip",
   "notes": [
-    "BMW M4 GT3 calibrada clique a clique: padrão, faixas, altura real, camber e toe medidos no jogo",
-    "Corvette Z06 GT3.R atualizada: altura padrão, pesos, mínimos, máximos e cliques +1 e −1 conferidos",
-    "Combustível entra no cálculo da altura real e do camber na BMW e na Corvette (medido de 5 a 120 L)",
-    "Cáster passa a mudar a altura dianteira na BMW, como no jogo"
+    "Comparar com análise por setor: tempo, velocidades mínima e máxima, quanto do setor é a fundo, freando ou rolando, e onde se perde mais",
+    "Comparar com análise curva a curva: entrada, mínima, saída, marcha, ponto de freada e o que muda entre as duas voltas",
+    "Mapa do Comparar com três modos: quem é mais rápido, velocidade da volta A e velocidade da volta B, com as curvas numeradas",
+    "Pressão aerodinâmica (150, 200 e 250 km/h), equilíbrio aerodinâmico, arrasto estimado, aceleração a fundo e velocidade máxima",
+    "Temperatura dos pneus e dos freios por roda, com gráfico dos pneus ao longo da volta",
+    "As voltas guardadas passam a levar temperaturas, carga por roda e acelerações; as antigas são regravadas sozinhas a partir das sessões no computador"
   ]
 }
