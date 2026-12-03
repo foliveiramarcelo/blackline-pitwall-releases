@@ -1,17 +1,13 @@
 {
-  "version": "0.6.8",
+  "version": "0.6.9",
   "date": "2026-12-03",
-  "asar": "app-0.6.8.asar",
-  "size": 2096218,
-  "sha256": "369c0c6c5f0088eb433bfa0bdc7b88683c2e13255c73b118de11589b86d9b62b",
+  "asar": "app-0.6.9.asar",
+  "size": 2124630,
+  "sha256": "3b4ab06d9625fedc4af2bcd0db4c08497c550c125c8caa73fd0734aa6889bf6d",
   "minElectron": "45.2.3",
-  "full": "BlacklinePitwall-0.6.8-Windows-x64.zip",
+  "full": "BlacklinePitwall-0.6.9-Windows-x64.zip",
   "notes": [
-    "Comparar com análise por setor: tempo, velocidades mínima e máxima, quanto do setor é a fundo, freando ou rolando, e onde se perde mais",
-    "Comparar com análise curva a curva: entrada, mínima, saída, marcha, ponto de freada e o que muda entre as duas voltas",
-    "Mapa do Comparar com três modos: quem é mais rápido, velocidade da volta A e velocidade da volta B, com as curvas numeradas",
-    "Pressão aerodinâmica (150, 200 e 250 km/h), equilíbrio aerodinâmico, arrasto estimado, aceleração a fundo e velocidade máxima",
-    "Temperatura dos pneus e dos freios por roda, com gráfico dos pneus ao longo da volta",
-    "As voltas guardadas passam a levar temperaturas, carga por roda e acelerações; as antigas são regravadas sozinhas a partir das sessões no computador"
+    "Debrief: a aba Engenharia agora analisa suspensão e aerodinâmica (estado do carro, equilíbrio aerodinâmico, curso por trecho, onde a suspensão chega ao fundo, amortecedores, equilíbrio ao longo da sessão) e dá sugestões uma de cada vez.",
+    "Debrief: saem a aba Setup e as perguntas de setup repetidas; as impressões do piloto ficam na aba Engenharia."
   ]
 }
