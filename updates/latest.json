@@ -1,13 +1,14 @@
 {
-  "version": "0.6.9",
-  "date": "2026-12-03",
-  "asar": "app-0.6.9.asar",
-  "size": 2124630,
-  "sha256": "3b4ab06d9625fedc4af2bcd0db4c08497c550c125c8caa73fd0734aa6889bf6d",
+  "version": "0.6.10",
+  "date": "2026-12-04",
+  "asar": "app-0.6.10.asar",
+  "size": 2130107,
+  "sha256": "42b99d42c2c6df5e3e4762c144e45f0a55a60b096ee32f0efdd1a0dcd438560d",
   "minElectron": "45.2.3",
-  "full": "BlacklinePitwall-0.6.9-Windows-x64.zip",
+  "full": "BlacklinePitwall-0.6.10-Windows-x64.zip",
   "notes": [
-    "Debrief: a aba Engenharia agora analisa suspensão e aerodinâmica (estado do carro, equilíbrio aerodinâmico, curso por trecho, onde a suspensão chega ao fundo, amortecedores, equilíbrio ao longo da sessão) e dá sugestões uma de cada vez.",
-    "Debrief: saem a aba Setup e as perguntas de setup repetidas; as impressões do piloto ficam na aba Engenharia."
+    "Telemetria: os níveis de TC e ABS vinham trocados na leitura do pacote do jogo. Corrigido na leitura ao vivo e nas sessões já gravadas.",
+    "Debrief: sem o cartão de setup confirmado e sem a tela de confirmar e salvar o setup ao fim da sessão.",
+    "Debrief: o Resumo agora traz só o principal, em tópicos. O debrief por stint e trecho a trecho foi para a aba Engenharia."
   ]
 }
